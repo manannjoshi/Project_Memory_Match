@@ -80,19 +80,19 @@ gcc -Wall src/main.c -o src/game
   <tbody>
     <tr>
       <td>1</td>
-      <td>Manan Joshi</td>
+      <td><a href="https://github.com/manannjoshi">Manan Joshi</a></td>
       <td><code>26CSU227</code></td>
       <td>Shuffling logic, match checking, and GitHub repository</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Ayaan Khan</td>
+      <td><a href="https://github.com/ayaank2301-dev">Ayaan Khan</a></td>
       <td><code>26CSU405</code></td>
       <td>Board printing function, input validation, and turn reset</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>Raunak Ranjan</td>
+      <td><a href="https://github.com/ranjanraunak882-coder">Raunak Ranjan</a></td>
       <td><code>26CSU242</code></td>
       <td>Move/pair tracking, screen clearing flow, testing, and report</td>
     </tr>
