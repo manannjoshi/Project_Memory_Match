@@ -1,0 +1,13 @@
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.dSYM/
+game
+memory_match
+~$*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
